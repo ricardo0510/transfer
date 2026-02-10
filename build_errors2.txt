@@ -1,0 +1,179 @@
+ Downloading crates ...
+  Downloaded vswhom v0.1.0
+  Downloaded vswhom-sys v0.1.3
+  Downloaded winreg v0.55.0
+  Downloaded windows_x86_64_msvc v0.48.5
+  Downloaded windows_x86_64_msvc v0.53.1
+  Downloaded windows_x86_64_msvc v0.52.6
+   Compiling proc-macro2 v1.0.106
+   Compiling quote v1.0.44
+   Compiling unicode-ident v1.0.23
+   Compiling cfg-if v1.0.4
+   Compiling zerocopy v0.8.39
+   Compiling serde_core v1.0.228
+   Compiling parking_lot_core v0.9.12
+    Checking windows-link v0.2.1
+   Compiling icu_normalizer_data v2.1.1
+   Compiling icu_properties_data v2.1.2
+   Compiling stable_deref_trait v1.2.1
+   Compiling zmij v1.0.20
+   Compiling siphasher v1.0.2
+   Compiling autocfg v1.5.0
+   Compiling serde v1.0.228
+   Compiling smallvec v1.15.1
+   Compiling siphasher v0.3.11
+   Compiling getrandom v0.3.4
+   Compiling thiserror v2.0.18
+    Checking itoa v1.0.17
+   Compiling getrandom v0.2.17
+   Compiling version_check v0.9.5
+   Compiling thiserror v1.0.69
+   Compiling getrandom v0.1.16
+   Compiling phf_shared v0.11.3
+   Compiling rand_core v0.6.4
+    Checking windows-sys v0.61.2
+   Compiling fnv v1.0.7
+    Checking pin-project-lite v0.2.16
+   Compiling typeid v1.0.3
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcJuTeQq\\symbols.o" "<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\icu_normalizer_data-a6cecbe5f813e31f\\build_script_build-a6cecbe5f813e31f.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\icu_normalizer_data-a6cecbe5f813e31f\\build_script_build-a6cecbe5f813e31f.build_script_build.d78beb5bfc0e436c-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+   Compiling ident_case v1.0.1
+note: `link.exe` returned an unexpected error
+
+note: in the Visual Studio installer, ensure the "C++ build tools" workload is selected
+
+   Compiling writeable v0.6.2
+error: could not compile `icu_normalizer_data` (build script) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcUsVbum\\symbols.o" "<6 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\zerocopy-3387b991ac0390da\\build_script_build-3387b991ac0390da.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\zerocopy-3387b991ac0390da\\build_script_build-3387b991ac0390da.build_script_build.39e4a9b436ae70dd-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcNR85ED\\symbols.o" "<3 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\thiserror-ba0f98ba7800b8d7\\build_script_build-ba0f98ba7800b8d7.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\thiserror-ba0f98ba7800b8d7\\build_script_build-ba0f98ba7800b8d7.build_script_build.f5371d21d6f70e15-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `zerocopy` (build script) due to 1 previous error
+error: could not compile `thiserror` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcRBCWbi\\symbols.o" "<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\typeid-8ce9326f22ac497d\\build_script_build-8ce9326f22ac497d.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\typeid-8ce9326f22ac497d\\build_script_build-8ce9326f22ac497d.build_script_build.13e5b3f3b6984d03-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `typeid` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustc5zDcUJ\\symbols.o" "<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\icu_properties_data-b93ab1a9f8213144\\build_script_build-b93ab1a9f8213144.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\icu_properties_data-b93ab1a9f8213144\\build_script_build-b93ab1a9f8213144.build_script_build.53c7595751b065f1-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `icu_properties_data` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcagXgLN\\symbols.o" "<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\parking_lot_core-0f9575b8cb61f8af\\build_script_build-0f9575b8cb61f8af.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\parking_lot_core-0f9575b8cb61f8af\\build_script_build-0f9575b8cb61f8af.build_script_build.b9ae9a3da8f34bf3-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `parking_lot_core` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcEIh8nm\\symbols.o" "<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\zmij-cdcbb7e22a1ae4c9\\build_script_build-cdcbb7e22a1ae4c9.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\zmij-cdcbb7e22a1ae4c9\\build_script_build-cdcbb7e22a1ae4c9.build_script_build.7933d13718afe00a-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `zmij` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcSudkms\\symbols.o" "<4 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\serde_core-9c3ebaa15f0e36fe\\build_script_build-9c3ebaa15f0e36fe.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\serde_core-9c3ebaa15f0e36fe\\build_script_build-9c3ebaa15f0e36fe.build_script_build.d43f98f46345f61b-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcxvwUjc\\symbols.o" "<4 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\serde_core-0a517838e82fbfe7\\build_script_build-0a517838e82fbfe7.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\serde_core-0a517838e82fbfe7\\build_script_build-0a517838e82fbfe7.build_script_build.f983369bc3309828-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `serde_core` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcKeOqzc\\symbols.o" "<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\quote-9ab32dfed0e8a91b\\build_script_build-9ab32dfed0e8a91b.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\quote-9ab32dfed0e8a91b\\build_script_build-9ab32dfed0e8a91b.build_script_build.94346f53ac484f82-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `serde_core` (build script) due to 1 previous error
+error: could not compile `quote` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcgHwJvC\\symbols.o" "<5 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\thiserror-8301596dfde0c629\\build_script_build-8301596dfde0c629.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\thiserror-8301596dfde0c629\\build_script_build-8301596dfde0c629.build_script_build.fe27d52dd05c5084-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `thiserror` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcKnVDJa\\symbols.o" "<2 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\getrandom-5e7db053c9dbaf7a\\build_script_build-5e7db053c9dbaf7a.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\getrandom-5e7db053c9dbaf7a\\build_script_build-5e7db053c9dbaf7a.build_script_build.4701b934be40b092-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcVGUFeF\\symbols.o" "<3 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\proc-macro2-15eeded0f47af644\\build_script_build-15eeded0f47af644.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\proc-macro2-15eeded0f47af644\\build_script_build-15eeded0f47af644.build_script_build.44f05ad8147f4a15-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `getrandom` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustc6hUHPV\\symbols.o" "<4 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\getrandom-6d5c0fb80564db59\\build_script_build-6d5c0fb80564db59.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\getrandom-6d5c0fb80564db59\\build_script_build-6d5c0fb80564db59.build_script_build.13dc7cfc791edcf9-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `proc-macro2` (build script) due to 1 previous error
+error: could not compile `getrandom` (build script) due to 1 previous error
+error: linking with `link.exe` failed: exit code: 1
+  |
+  = note: "link.exe" "/NOLOGO" "C:\\Users\\Ricardo\\AppData\\Local\\Temp\\rustcKW59Sd\\symbols.o" "<4 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libwindows_targets-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,libcfg_if-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\serde-0caa78f755236cc8\\build_script_build-0caa78f755236cc8.exe" "/OPT:REF,NOICF" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: link: extra operand 'C:\\Users\\Ricardo\\Desktop\\project\\transfer\\src-tauri\\target\\debug\\build\\serde-0caa78f755236cc8\\build_script_build-0caa78f755236cc8.build_script_build.c54ff5fb301ff00b-cgu.0.rcgu.o'
+          Try 'link --help' for more information.
+          
+
+error: could not compile `serde` (build script) due to 1 previous error
